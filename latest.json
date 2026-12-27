@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-27 17:57",
+  "updatedAt": "2026-12-27 22:03",
   "phone": {
     "versionCode": 17,
     "versionName": "1.5.0",
@@ -12,15 +12,15 @@
     "lanzouName": "wristai-app-1.5.0.apk"
   },
   "watch": {
-    "versionCode": 22,
-    "versionName": "1.3.2",
-    "size": 249882,
-    "sha256": "9bd49c985fc22847eb2404ddd5a45683eeb6fc6489998433e2cf7a4f4746f733",
-    "githubPath": "rpk/com.vela.wristai.debug.1.3.2.rpk",
-    "lanzouUrl": "https://caonimabi1145.lanzoub.com/i8Zpj4ky9ihi",
-    "lanzouPwd": "d5bv",
-    "lanzouName": "wristai-rpk-1.3.2.zip",
+    "versionCode": 23,
+    "versionName": "1.3.3",
+    "size": 250191,
+    "sha256": "6f62ca6efb37eb030ca6309111ca1b68c50adca4f3b2a405956bad4d680a8252",
+    "githubPath": "rpk/com.vela.wristai.debug.1.3.3.rpk",
+    "lanzouUrl": "https://caonimabi1145.lanzoub.com/iWxyg4kyx3wh",
+    "lanzouPwd": "g8qx",
+    "lanzouName": "wristai-rpk-1.3.3.zip",
     "lanzouZip": true,
-    "rpkName": "com.vela.wristai.debug.1.3.2.rpk"
+    "rpkName": "com.vela.wristai.debug.1.3.3.rpk"
   }
 }
