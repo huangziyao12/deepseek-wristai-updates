@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-27 17:47",
+  "updatedAt": "2026-12-27 17:50",
   "phone": {
     "versionCode": 17,
     "versionName": "1.5.0",
-    "size": 1454922,
-    "sha256": "8275664d3b5c9384a16c3f94e401eb50885be6d28d86f0db0102d27881f67bed",
+    "size": 1453710,
+    "sha256": "88e06fd2ab464efa3647ba7fdd572b29def1567ff7bad39af9df8458743f9456",
     "githubPath": "apk/wristai-voice-debug.apk",
-    "lanzouUrl": "https://caonimabi1145.lanzoub.com/iKIMv4ky95ad",
-    "lanzouPwd": "i4cw",
+    "lanzouUrl": "https://caonimabi1145.lanzoub.com/itYki4ky98ta",
+    "lanzouPwd": "bs0b",
     "lanzouName": "wristai-app-1.5.0.apk"
   },
   "watch": {
