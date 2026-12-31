@@ -1,26 +1,27 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-31 13:36",
+  "updatedAt": "2026-12-31 13:54",
+  "appName": "DSH",
   "phone": {
-    "versionCode": 19,
-    "versionName": "1.5.2",
-    "size": 1465680,
-    "sha256": "05bc14078d7b231dc62a2658c65bccae9beaf8399180e3f2393ed9695bbb3620",
-    "githubPath": "apk/wristai-voice-1.5.2.apk",
-    "lanzouUrl": "https://caonimabi1145.lanzoub.com/iAqHE4lbtl9g",
-    "lanzouPwd": "2n45",
-    "lanzouName": "wristai-voice-1.5.2.apk"
+    "versionCode": 20,
+    "versionName": "1.6.0",
+    "size": 1685930,
+    "sha256": "7edef1f0f355abab02817902ae607fe762640d92df48744fb64e2b187d87d8a0",
+    "githubPath": "apk/dsh-1.6.0.apk",
+    "lanzouUrl": "https://caonimabi1145.lanzoub.com/il0Q74lbuz2j",
+    "lanzouPwd": "bssn",
+    "lanzouName": "dsh-1.6.0.apk"
   },
   "watch": {
-    "versionCode": 25,
-    "versionName": "1.3.5",
-    "size": 260536,
-    "sha256": "512c90ac3498c374e3f1934ef2283208e723fed7ae353061841a56405dfc36b8",
-    "githubPath": "rpk/com.vela.wristai.debug.1.3.5.rpk",
-    "lanzouUrl": "https://caonimabi1145.lanzoub.com/iLaBV4lbtlah",
-    "lanzouPwd": "foyv",
-    "lanzouName": "wristai-rpk-1.3.5.zip",
+    "versionCode": 26,
+    "versionName": "1.4.0",
+    "size": 267138,
+    "sha256": "35457fd9aeb63eb9c90850d87c36459d1cd006770b6bc0cc01d5a45d494bdd76",
+    "githubPath": "rpk/com.vela.wristai.debug.1.4.0.rpk",
+    "lanzouUrl": "https://caonimabi1145.lanzoub.com/iqp1M4lbuz3a",
+    "lanzouPwd": "1vnb",
+    "lanzouName": "dsh-rpk-1.4.0.zip",
     "lanzouZip": true,
-    "rpkName": "com.vela.wristai.debug.1.3.5.rpk"
+    "rpkName": "com.vela.wristai.debug.1.4.0.rpk"
   }
 }
