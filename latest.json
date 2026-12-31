@@ -1,26 +1,26 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-31 13:18",
+  "updatedAt": "2026-12-31 13:36",
   "phone": {
-    "versionCode": 18,
-    "versionName": "1.5.1",
-    "size": 1465689,
-    "sha256": "7ec24ab7e6a53e6d5f0215294c9cf8d09e6bc3a20493fd6bcf3d42849e5661b0",
-    "githubPath": "apk/wristai-voice-1.5.1.apk",
-    "lanzouUrl": "https://caonimabi1145.lanzoub.com/iXnRy4lbrvmh",
-    "lanzouPwd": "i4pf",
-    "lanzouName": "wristai-app-1.5.1.apk"
+    "versionCode": 19,
+    "versionName": "1.5.2",
+    "size": 1465680,
+    "sha256": "05bc14078d7b231dc62a2658c65bccae9beaf8399180e3f2393ed9695bbb3620",
+    "githubPath": "apk/wristai-voice-1.5.2.apk",
+    "lanzouUrl": "https://caonimabi1145.lanzoub.com/iAqHE4lbtl9g",
+    "lanzouPwd": "2n45",
+    "lanzouName": "wristai-voice-1.5.2.apk"
   },
   "watch": {
-    "versionCode": 24,
-    "versionName": "1.3.4",
-    "size": 260398,
-    "sha256": "8ad11dca792094abdfa9b11fa9eb2919d641e365f524d4a92488ef5a9d12336d",
-    "githubPath": "rpk/com.vela.wristai.debug.1.3.4.rpk",
-    "lanzouUrl": "https://caonimabi1145.lanzoub.com/iO1VN4lbrvoj",
-    "lanzouPwd": "8nmm",
-    "lanzouName": "wristai-rpk-1.3.4.zip",
+    "versionCode": 25,
+    "versionName": "1.3.5",
+    "size": 260536,
+    "sha256": "512c90ac3498c374e3f1934ef2283208e723fed7ae353061841a56405dfc36b8",
+    "githubPath": "rpk/com.vela.wristai.debug.1.3.5.rpk",
+    "lanzouUrl": "https://caonimabi1145.lanzoub.com/iLaBV4lbtlah",
+    "lanzouPwd": "foyv",
+    "lanzouName": "wristai-rpk-1.3.5.zip",
     "lanzouZip": true,
-    "rpkName": "com.vela.wristai.debug.1.3.4.rpk"
+    "rpkName": "com.vela.wristai.debug.1.3.5.rpk"
   }
 }
