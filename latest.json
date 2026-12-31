@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-31 21:02",
+  "updatedAt": "2026-12-31 21:06",
   "appName": "DSH",
   "phone": {
     "versionCode": 32,
@@ -13,15 +13,15 @@
     "lanzouName": "dsh-1.9.8.apk"
   },
   "watch": {
-    "versionCode": 29,
-    "versionName": "1.6.1",
-    "size": 704376,
-    "sha256": "a108a0640b1487f9d254e0f9448aae4a082d7d8e8632f2bb0e282dccc79f4b4a",
-    "githubPath": "rpk/com.vela.wristai.debug.1.6.1.rpk",
-    "lanzouUrl": "https://caonimabi1145.lanzoub.com/imiNH4ld5xsf",
-    "lanzouPwd": "3rzx",
-    "lanzouName": "dsh-rpk-1.6.1.zip",
+    "versionCode": 30,
+    "versionName": "1.6.2",
+    "size": 704877,
+    "sha256": "99e6951dbea15617f37ca43b5d6938a11e46c696e3322722e8a48b652bd3cf43",
+    "githubPath": "rpk/com.vela.wristai.debug.1.6.2.rpk",
+    "lanzouUrl": "https://caonimabi1145.lanzoub.com/i0UoU4ld69yd",
+    "lanzouPwd": "di17",
+    "lanzouName": "dsh-rpk-1.6.2.zip",
     "lanzouZip": true,
-    "rpkName": "com.vela.wristai.debug.1.6.1.rpk"
+    "rpkName": "com.vela.wristai.debug.1.6.2.rpk"
   }
 }
