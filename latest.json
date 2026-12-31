@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-31 23:16",
+  "updatedAt": "2026-12-31 23:24",
   "appName": "DSH",
   "phone": {
-    "versionCode": 33,
-    "versionName": "1.9.9",
-    "size": 4333263,
-    "sha256": "c93b0dab2e24e90ad9f32892fe5071bce9d1c7427f5c49b24d7c124323d6584e",
-    "githubPath": "apk/dsh-1.9.9.apk",
-    "lanzouUrl": "https://caonimabi1145.lanzoub.com/iauuf4ldh8kj",
-    "lanzouPwd": "91nh",
-    "lanzouName": "dsh-1.9.9.apk"
+    "versionCode": 34,
+    "versionName": "1.9.10",
+    "size": 4333739,
+    "sha256": "6e2186a2ce75f0441e72b0c3966596518cef25c0d1b848aecef8adf9e33b90f3",
+    "githubPath": "apk/dsh-1.9.10.apk",
+    "lanzouUrl": "https://caonimabi1145.lanzoub.com/il1Mm4ldhz9a",
+    "lanzouPwd": "e3bo",
+    "lanzouName": "dsh-1.9.10.apk"
   },
   "watch": {
     "versionCode": 32,
