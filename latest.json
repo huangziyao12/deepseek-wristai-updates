@@ -1,28 +1,28 @@
 {
   "schema": 1,
-  "updatedAt": "2027-01-02 18:22",
+  "updatedAt": "2027-01-02 18:30",
   "appName": "DSH",
   "phone": {
-    "url": "https://github.com/huangziyao12/deepseek-wristai-updates/raw/main/apk/dsh-1.9.26.apk",
-    "githubPath": "apk/dsh-1.9.26.apk",
-    "versionName": "1.9.26",
-    "versionCode": 50,
-    "size": 4379770,
-    "sha256": "03164aff9f3f216218893ac497ba8d9a381c85525c5cde51aa600ebd723f5aac",
-    "lanzouName": "dsh-1.9.26.apk",
-    "lanzouUrl": "https://caonimabi1145.lanzoub.com/ilzNT4liw64b",
+    "url": "https://github.com/huangziyao12/deepseek-wristai-updates/raw/main/apk/dsh-1.9.27.apk",
+    "githubPath": "apk/dsh-1.9.27.apk",
+    "versionName": "1.9.27",
+    "versionCode": 51,
+    "size": 4625985,
+    "sha256": "60a9dae4d76a08cddec8aa3ab8f5fffac9f7ae9a9eb95c0d5a37004819cae591",
+    "lanzouName": "dsh-1.9.27.apk",
+    "lanzouUrl": "https://caonimabi1145.lanzoub.com/i7JMe4lixe8j",
     "lanzouPwd": "cnt4"
   },
   "watch": {
-    "versionCode": 43,
-    "versionName": "1.6.15",
-    "size": 795871,
-    "sha256": "177ce1bb69910fae690bc99739d80bfb91d088ab8b3ad65c9040d92e7f9e74f0",
-    "githubPath": "rpk/com.vela.wristai.debug.1.6.15.rpk",
-    "lanzouUrl": "https://caonimabi1145.lanzoub.com/iTGcv4liw5yf",
+    "versionCode": 44,
+    "versionName": "1.6.16",
+    "size": 796076,
+    "sha256": "f3a4685afb7bbdf0c3cd7757178cbe0be644ad158000ac90c659fb1c17eec4c5",
+    "githubPath": "rpk/com.vela.wristai.debug.1.6.16.rpk",
+    "lanzouUrl": "https://caonimabi1145.lanzoub.com/iDvQ64lixeab",
     "lanzouPwd": "cnt4",
-    "lanzouName": "dsh-rpk-1.6.15.zip",
+    "lanzouName": "dsh-rpk-1.6.16.zip",
     "lanzouZip": true,
-    "rpkName": "com.vela.wristai.debug.1.6.15.rpk"
+    "rpkName": "com.vela.wristai.debug.1.6.16.rpk"
   }
 }
