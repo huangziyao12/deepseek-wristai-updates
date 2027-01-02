@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "updatedAt": "2027-01-02 20:06",
+  "updatedAt": "2027-01-02 20:15",
   "appName": "DSH",
   "lanzouFolderName": "DeepSeek手环版更新",
   "lanzouFolderUrl": "https://caonimabi1145.lanzoub.com/b00jfxmq9g",
   "lanzouFolderPwd": "cnt4",
   "phone": {
-    "url": "https://github.com/huangziyao12/deepseek-wristai-updates/raw/main/apk/dsh-1.9.30.apk",
-    "githubPath": "apk/dsh-1.9.30.apk",
-    "versionName": "1.9.30",
-    "versionCode": 54,
-    "size": 4387374,
-    "sha256": "7e68db2f6641baec666e3526b9648b4abf5d4741adf3a41a7a4736bd033423a2",
-    "lanzouName": "dsh-1.9.30.apk",
-    "lanzouUrl": "https://caonimabi1145.lanzoub.com/iubUv4lj809c",
+    "url": "https://github.com/huangziyao12/deepseek-wristai-updates/raw/main/apk/dsh-1.9.31.apk",
+    "githubPath": "apk/dsh-1.9.31.apk",
+    "versionName": "1.9.31",
+    "versionCode": 55,
+    "size": 4385737,
+    "sha256": "34e0c1b578a9d133c1e92f9b7f0cb50305f0cf1da2b391e1264b4a942fadc3f6",
+    "lanzouName": "dsh-1.9.31.apk",
+    "lanzouUrl": "https://caonimabi1145.lanzoub.com/iyUz74ljih4j",
     "lanzouPwd": "cnt4"
   },
   "watch": {
