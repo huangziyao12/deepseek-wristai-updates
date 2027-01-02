@@ -1,1 +1,28 @@
-{"appName":"DSH","updatedAt":"2027-01-02 17:40","schema":1,"phone":{"sha256":"e844a885c568e8fbccb2e2a86520389a45e21475da21f232c0cc3ac306f3c549","githubPath":"apk/dsh-1.9.23.apk","lanzouPwd":"cnt4","versionName":"1.9.23","versionCode":47,"size":4375113,"lanzouUrl":"https://caonimabi1145.lanzoub.com/iPes44lisk6d","url":"https://github.com/huangziyao12/deepseek-wristai-updates/raw/main/apk/dsh-1.9.23.apk","lanzouName":"dsh-1.9.23.apk"},"watch":{"sha256":"eea582b2ed1831bd330a22834ba4e7bd21a10b968bf0ca4fcf07f407cdd41ea7","githubPath":"rpk/com.vela.wristai.debug.1.6.12.rpk","lanzouPwd":"cnt4","versionName":"1.6.12","versionCode":40,"rpkName":"com.vela.wristai.debug.1.6.12.rpk","size":792872,"lanzouUrl":"https://caonimabi1145.lanzoub.com/iHsm04lisk4b","lanzouZip":true,"lanzouName":"dsh-rpk-1.6.12.zip"}}
+{
+  "schema": 1,
+  "updatedAt": "2027-01-02 17:58",
+  "appName": "DSH",
+  "phone": {
+    "url": "https://github.com/huangziyao12/deepseek-wristai-updates/raw/main/apk/dsh-1.9.24.apk",
+    "githubPath": "apk/dsh-1.9.24.apk",
+    "versionName": "1.9.24",
+    "versionCode": 48,
+    "size": 4375286,
+    "sha256": "cac0b8ea69a469b3d50855b6e8b1f28812a1e988ed087ea0f21433e6e2326ded",
+    "lanzouName": "dsh-1.9.24.apk",
+    "lanzouUrl": "https://caonimabi1145.lanzoub.com/ilLw44liu1di",
+    "lanzouPwd": "cnt4"
+  },
+  "watch": {
+    "versionCode": 41,
+    "versionName": "1.6.13",
+    "size": 799169,
+    "sha256": "d408022ddfe2672cf80adf2f909b4678c0040ea3c372961f59b9117ae8de4740",
+    "githubPath": "rpk/com.vela.wristai.debug.1.6.13.rpk",
+    "lanzouUrl": "https://caonimabi1145.lanzoub.com/iLvkt4liu19e",
+    "lanzouPwd": "cnt4",
+    "lanzouName": "dsh-rpk-1.6.13.zip",
+    "lanzouZip": true,
+    "rpkName": "com.vela.wristai.debug.1.6.13.rpk"
+  }
+}
