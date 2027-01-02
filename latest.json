@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2027-01-02 19:36",
+  "updatedAt": "2027-01-02 20:06",
   "appName": "DSH",
   "lanzouFolderName": "DeepSeek手环版更新",
   "lanzouFolderUrl": "https://caonimabi1145.lanzoub.com/b00jfxmq9g",
@@ -17,15 +17,15 @@
     "lanzouPwd": "cnt4"
   },
   "watch": {
-    "versionCode": 47,
-    "versionName": "1.6.19",
-    "size": 801733,
-    "sha256": "8ec134b72b52f26947eb0ccee40efceccbeb20d132b8a756046f3697a3bbe67d",
-    "githubPath": "rpk/com.vela.wristai.debug.1.6.19.rpk",
-    "lanzouUrl": "https://caonimabi1145.lanzoub.com/ibir54lj80tc",
+    "versionCode": 48,
+    "versionName": "1.6.20",
+    "size": 802320,
+    "sha256": "993bfc5fd6e9053e227e3c0208ca1e3ec9c93923f6daf6287e4f6abe9828df60",
+    "githubPath": "rpk/com.vela.wristai.debug.1.6.20.rpk",
+    "lanzouUrl": "https://caonimabi1145.lanzoub.com/iBAxg4ljfyed",
     "lanzouPwd": "cnt4",
-    "lanzouName": "dsh-rpk-1.6.19.zip",
+    "lanzouName": "dsh-rpk-1.6.20.zip",
     "lanzouZip": true,
-    "rpkName": "com.vela.wristai.debug.1.6.19.rpk"
+    "rpkName": "com.vela.wristai.debug.1.6.20.rpk"
   }
 }
