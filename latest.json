@@ -2,6 +2,9 @@
   "schema": 1,
   "updatedAt": "2027-01-02 18:43",
   "appName": "DSH",
+  "lanzouFolderName": "DeepSeek手环版更新",
+  "lanzouFolderUrl": "https://caonimabi1145.lanzoub.com/b00jfxmq9g",
+  "lanzouFolderPwd": "cnt4",
   "phone": {
     "url": "https://github.com/huangziyao12/deepseek-wristai-updates/raw/main/apk/dsh-1.9.28.apk",
     "githubPath": "apk/dsh-1.9.28.apk",
